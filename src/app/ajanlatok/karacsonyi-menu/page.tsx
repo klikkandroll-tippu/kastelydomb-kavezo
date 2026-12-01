@@ -2,12 +2,13 @@
 import {useMemo,useState} from "react";
 import Image from "next/image";
 import Link from "next/link";
+const fishSoupImage = "halaszle-pontyszelettel-kastelydomb.webp";
 const products= [
   {id:"szarnyas",image:"szarnyas-tal-kastelydomb.webp",name:"Szárnyas tál",price:17000,description:"1 adag Cordon bleu; 1 adag szezámmagos rántott csirkemell; 1 adag vaslapon sült csirkemell; 1 adag gödöllői csirkerolád; vegyes köret (rizi-bizi és kemencés burgonya)."},
   {id:"malac",image:"malac-tal-kastelydomb.webp",name:"Malac tál",price:17000,description:"1 adag menyecske láb rántva (baconnel és sajttal töltött borda); 1 adag cigánypecsenye kakastaréjjal; 1 adag rántott sertésborda; 1 adag debreceni sertésrolád; vegyes köret (rizi-bizi és kemencés burgonya)."},
   {id:"vega",image:"vega-tal-kastelydomb.webp",name:"Vega tál",price:15000,description:"1 adag rántott trappista sajt; 1 adag sokmagvas bundában sült rántott camembert; 1 adag szezámmagos rántott karfiolrózsa; 1 adag kapros túróval töltött rántott gombafej; vegyes köret (rizi-bizi és kemencés burgonya)."},
-  {id:"halaszle",image:"halaszle-pontyszelettel-kastelydomb.webp",name:"Halászlé pontyszelettel",price:3000,description:"Halászlé pontyszelettel. Igény szerint külön rendelhető hozzá belsőség."},
-  {id:"belsoseg",name:"Plusz belsőség a halászléhez",price:1000,description:"Igény szerint rendelhető belsőség a pontyszeletes halászléhez."},
+  {id:"halaszle",image:fishSoupImage,name:"Halászlé pontyszelettel",price:3000,description:"Halászlé pontyszelettel. Igény szerint külön rendelhető hozzá belsőség."},
+  {id:"belsoseg",image:fishSoupImage,name:"Plusz belsőség a halászléhez",price:1000,description:"Igény szerint rendelhető belsőség a pontyszeletes halászléhez."},
   {id:"ponty",image:"egyszemelyes-rantottponty-tal-kastelydomb.webp",name:"Egyszemélyes rántottponty-tál",price:4300,description:"1 adag rántott pontyszelet, majonézes burgonyasalátával."},
   {id:"hidegtal",image:"egyszemelyes-hidegtal-kastelydomb.webp",name:"Egyszemélyes hidegtál",price:8000,description:"Kaszinótojás (1 db); sonkatekercs (1 db); debreceni rolád (2 szelet); sajttal töltött csirkerolád (2 szelet); BBQ csirkecsíkok (3 db); fasírtgolyó (4 db); franciasaláta (1 adag)."},
   {id:"francia",image:"franciasalata-kastelydomb.webp",name:"Franciasaláta",price:600,description:"Franciasaláta. Önálló rendelés esetén minimum 5 adag ebből a fajtából.",salad:true},
