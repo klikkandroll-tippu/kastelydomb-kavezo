@@ -24,6 +24,11 @@ export const menuDishes = [
 ["2026-12-02","Csontleves kiskocka tésztával","Főtt tojás, Sóskamártás, Tört burgonya","Babfőzelék, feltét","Fűszervajas csirkemell, Párolt rizs"],
 ["2026-12-03","Lebbencsleves","Kentucky csirke, Párolt rizs","Vadas sertéssült, Spagetti","Velővel töltött borda, Hasábburgonya"],
 ["2026-12-04","Tárkonyos raguleves","Krumplis tészta","Rizsfelfújt málna öntettel","Natur szelet sajtmártással, Párolt rizs"],
+["2026-12-07","Kertész leves","Borsos tokány, Főtt burgonya","Mézes-mustáros csirkeragu, Párolt rizs","Pelermói szelet, Párolt rizs"],
+["2026-12-08","Sárgaborsó leves","Rakott kelkáposzta","Bolognai spagetti, Reszelt sajt","Nyíri borda, Hasábburgonya"],
+["2026-12-09","Húsleves daragaluskával","Zöldborsófőzelék, feltét","Burgonyafőzelék, feltét","Parajos penne pirított csirkefalatokkal"],
+["2026-12-10","Karalábé leves","Sertéssült, Meggymártás, Pirított dara","Rántott szelet, Kukoricás rizs","Röszkei töltött borda (sajt,sonka,cs.uborka), Pirított burgonya"],
+["2026-12-11","Gulyásleves","Mákos/Dejós tészta","Túrógombóc édes tejföllel","Csirkecsíkok 'Orly' módra, Párolt rizs"],
 ];
 
 function archiveFriday(date:string){
