@@ -65,6 +65,7 @@ const nextConfig: NextConfig = {
     // Serve HTML before App Router pages so the public URL stays clean.
     return {
       beforeFiles: [
+        { source: "/unnep", destination: "https://kastelydomb-karacsony-demo.vercel.app/" },
         ...pages.filter(({ source }) => source !== "/napimenu"),
         ...sectionPaths.map((source) => ({ source, destination: "/kastelydomb-v2.html" })),
       ],
