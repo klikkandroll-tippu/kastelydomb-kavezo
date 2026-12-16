@@ -20,9 +20,9 @@ function escapeHtml(value: string) {
 export async function GET() {
   const template = await readFile(menuTemplate, "utf8");
   const days = currentMenuDays();
-  const content = days.length ? days.map(({ date, soup, A, B, C }) => `
+  const content = days.length ? days.map(({ date, soup, A, B, C, deliveryNote }) => `
     <section class="menu-preview-day">
-      <h4><time datetime="${date}">${dateLabel.format(new Date(`${date}T12:00:00Z`))}</time></h4>
+      <h4><time datetime="${date}">${dateLabel.format(new Date(`${date}T12:00:00Z`))}</time>${deliveryNote ? ` <span class="delivery-note">${escapeHtml(deliveryNote)}</span>` : ""}</h4>
       <dl>
         <dt>Leves</dt><dd>${escapeHtml(soup)}</dd>
         <dt>A menü</dt><dd>${escapeHtml(A)}</dd>
