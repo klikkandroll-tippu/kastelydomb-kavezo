@@ -26,13 +26,12 @@ export async function GET() {
       <dl>
         <dt>Leves</dt><dd>${escapeHtml(soup)}</dd>
         <dt>A menü</dt><dd>${escapeHtml(A)}</dd>
-        <dt>B menü</dt><dd>${escapeHtml(B || 'Ezen a napon nem elérhető')}</dd>
-        <dt>C menü</dt><dd>${escapeHtml(C || 'Ezen a napon nem elérhető')}</dd>
+        <dt>B menü</dt><dd>${escapeHtml(B || 'Nem rendelhető.')}</dd>
+        <dt>C menü</dt><dd>${escapeHtml(C || 'Nem rendelhető.')}</dd>
       </dl>
     </section>`).join("") : '<p class="fineprint">Jelenleg nincs közzétett heti menü.</p>';
 
-  const holidayNotice = days.some(({date}) => date === "2026-12-21") ? '<aside class="fineprint"><strong>Ünnepi ajánlat:</strong> december 24.: halászlé, mákos vagy diós bejgli. A december 25-i ajánlat húsleves eperlevéllel és töltött káposzta; a töltött káposztát december 24-én szállítjuk. Az ünnepi tételek rendeléséről érdeklődjön: <a href="tel:+36302644081">+36 30 264 4081</a>.</aside>' : "";
-  return new Response(template.replace(slot, () => holidayNotice + slot + content), {
+  return new Response(template.replace(slot, () => slot + content), {
     headers: { "Content-Type": "text/html; charset=utf-8", "Cache-Control": "no-store" },
   });
 }

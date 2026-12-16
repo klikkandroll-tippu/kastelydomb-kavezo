@@ -37,6 +37,8 @@ export const menuDishes = [
 ["2026-12-21","Zöldséges daragaluskaleves","Pásztortarhonya","Karfiolos-sajtos csirketokány, párolt rizs","Holstein szelet, párolt rizs"],
 ["2026-12-22","Reszelt tésztaleves","Stefánia vagdalt, párolt rizs","Körömpörkölt burgonyával","Tanyasi töltött borda (szalonna, mustár, csemegeuborka), tört burgonya"],
 ["2026-12-23","Zöldbableves","Borzas szelet, petrezselymes rizs","",""],
+["2026-12-24","Halászlé","Mákos vagy diós bejgli","",""],
+["2026-12-25","Húsleves eperlevéllel","Töltött káposzta – December 24.-én szállítjuk!","",""],
 ];
 
 function archiveFriday(date:string){
