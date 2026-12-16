@@ -38,6 +38,7 @@ export async function POST(req:NextRequest){
     const vals=["A","B","C","soup"].map(k=>day[k]??0);
     if(vals.some(n=>!Number.isInteger(n)||n<0||n>10))return bad("Érvénytelen adagszám.");
     const [a,b,c,s]=vals,n=a+b+c;if(!n)return bad("Csak leves nem rendelhető.");
+    if((a&&!row[2])||(b&&!row[3])||(c&&!row[4])||(s&&!row[1]))return bad("A választott fogás ezen a napon nem elérhető.");
     if(s<c||s>n)return bad("A levesek száma nem megfelelő.");
     if(d.plan==="no"&&(a||b||s!==c))return bad("Előfizetés nélkül kizárólag C menü rendelhető levessel.");
     if(day.date<now.date || (day.date===now.date && now.minutes >= (d.fulfillment==="delivery"?540:870)))return bad("Az egyik kiválasztott nap rendelési határideje lejárt.");
