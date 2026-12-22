@@ -39,6 +39,11 @@ export const menuDishes = [
 ["2026-12-23","Zöldbableves","Borzas szelet, petrezselymes rizs","",""],
 ["2026-12-24","Halászlé","Mákos vagy diós bejgli","",""],
 ["2026-12-25","Húsleves eperlevéllel","Töltött káposzta","",""],
+["2026-12-28","Zellerkrémleves","Zúzapörkölt tarhonyával","Brassói aprópecsenye, főtt burgonya","Zöldséges töltött borda, párolt rizs"],
+["2026-12-29","Árpagyöngyleves","Rakott burgonya","Carbonara penne","Tanyasi töltött borda (szalonna, mustár, csemegeuborka), tört burgonya"],
+["2026-12-30","Gombaleves","Rántott sertésszelet, rizi-bizi","",""],
+["2026-12-31","Tojásleves","Töltött dagadó, petrezselymes burgonya","",""],
+["2027-01-01","Csontleves májgaluskával","Lencsefőzelék, feltét","",""],
 ];
 
 function archiveFriday(date:string){
@@ -65,7 +70,7 @@ export function menuTime(at = new Date()) {
 export function currentMenuDays(at = new Date()) {
   const now = menuTime(at);
   return menuDishes.map(([date, soup, A, B, C]) => ({ date, soup, A, B, C, archiveOn: archiveFriday(date),
-    deliveryNote: date === "2026-12-25" ? "December 24.-én szállítjuk!" : undefined,
+    deliveryNote: date === "2026-12-25" ? "December 24.-én szállítjuk!" : date === "2027-01-01" ? "December 31-én szállítjuk!" : undefined,
   }))
     .filter(({ archiveOn }) => now.date < archiveOn || (now.date === archiveOn && now.minutes < 900));
 }
