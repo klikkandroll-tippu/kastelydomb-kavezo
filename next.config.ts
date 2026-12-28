@@ -6,6 +6,10 @@ const pages = [
     "destination": "/kastelydomb-v2.html"
   },
   {
+    "source": "/pizzaakcio",
+    "destination": "/pizzaakcio.html"
+  },
+  {
     "source": "/napimenu",
     "destination": "/kastelydomb-napi-menu-v7.html"
   },
