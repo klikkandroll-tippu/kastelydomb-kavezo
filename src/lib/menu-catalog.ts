@@ -44,6 +44,11 @@ export const menuDishes = [
 ["2026-12-30","Gombaleves","Rántott sertésszelet, rizi-bizi","",""],
 ["2026-12-31","Tojásleves","Töltött dagadó, petrezselymes burgonya","",""],
 ["2027-01-01","Csontleves májgaluskával","Lencsefőzelék, feltét","",""],
+["2027-01-04","Sárgaborsó leves","Stroganoff ragu, párolt rizs","Sertéspaprikás, szarvacskatészta","Kolbásszal töltött borda, hasábburgonya"],
+["2027-01-05","Brokkoli krémleves","Vagdalt szelet, főtt burgonya","Rizseshús","Párizsi szelet, párolt rizs"],
+["2027-01-06","Húsleves eperlevéllel","Zöldborsófőzelék, feltét","Főtt tojás, spenót, tört burgonya","Sertésszelet parasztosan, tört burgonya"],
+["2027-01-07","Sárgarépás tarhonya leves","Rántott csirkecomb filé, petrezselymes burgonya","Búboshús, párolt rizs","Kassai töltött borda (sonka, tojás, zöldborsó), petrezselymes rizs"],
+["2027-01-08","Tárkonyos raguleves","Káposztás tészta","Szilvásgombóc fahéjas porcukorral","Cigánypecsenye, tepsis burgonya"],
 ];
 
 function archiveFriday(date:string){
